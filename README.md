@@ -54,7 +54,7 @@ Here are some ideas to get you started:
 <p align="left">
   <a href="https://www.linkedin.com/in/samuel-s-3a462420b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:samsylvia101@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.chess.com/member/suntzu15"><img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white alt="Chess" /></a>
+   <a href="https://www.chess.com/member/suntzu15"><img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Chess.com" /></a>
 </p>
 
 

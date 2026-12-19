@@ -25,8 +25,6 @@ Here are some ideas to get you started:
 🌱 &nbsp; **Networking, PC Hardware/Maintence, AWS Infrastructure**  
 💬 &nbsp; **Finding a community of builders with common interests**  
 ⚡ &nbsp; **Enjoying OverTheWire Labs and Database Detective**        
-❓ &nbsp; **Ask me about proofs, logic, music, or comics**
-
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
